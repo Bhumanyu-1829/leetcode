@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Bhumanyu-1829/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Bhumanyu-1829/leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Bhumanyu-1829/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Bhumanyu-1829/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Bhumanyu-1829/leetcode/tree/master/0268-missing-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bhumanyu-1829/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Divide and Conquer
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Bhumanyu-1829/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Bhumanyu-1829/leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Bhumanyu-1829/leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Bhumanyu-1829/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Bhumanyu-1829/leetcode/tree/master/0268-missing-number) |
 ## Counting
 |  |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bhumanyu-1829/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Bhumanyu-1829/leetcode/tree/master/0014-longest-common-prefix) |
+| [0242-valid-anagram](https://github.com/Bhumanyu-1829/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Bhumanyu-1829/leetcode/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/0796-rotate-string) |
