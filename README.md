@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Bhumanyu-1829/leetcode/tree/master/0014-longest-common-prefix) |
 | [0344-reverse-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Bhumanyu-1829/leetcode/tree/master/0392-is-subsequence) |
+| [0796-rotate-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/0796-rotate-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bhumanyu-1829/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Bhumanyu-1829/leetcode/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Bhumanyu-1829/leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
