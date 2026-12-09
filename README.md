@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Bhumanyu-1829/leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Bhumanyu-1829/leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Bhumanyu-1829/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0704-binary-search](https://github.com/Bhumanyu-1829/leetcode/tree/master/0704-binary-search) |
 | [1470-shuffle-the-array](https://github.com/Bhumanyu-1829/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Bhumanyu-1829/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Bhumanyu-1829/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bhumanyu-1829/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Bhumanyu-1829/leetcode/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Bhumanyu-1829/leetcode/tree/master/0704-binary-search) |
 ## Greedy
 |  |
 | ------- |
